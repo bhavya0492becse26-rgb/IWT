@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>College Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: stretch;
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            text-align: center;
+            flex: 1;
+            border-radius: 10px;
+            box-shadow: 0 0 8px gray;
+        }
+
+        .card h2 {
+            color: navy;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <p>Welcome to Our College Website</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home" class="container">
+
+        <div class="card" id="about">
+            <h2>About Us</h2>
+            <p>
+                ABC College provides quality education
+                and excellent learning opportunities.
+            </p>
+        </div>
+
+        <div class="card" id="courses">
+            <h2>Our Courses</h2>
+            <p>
+                We offer B.Tech, BCA, MBA and other
+                professional courses.
+            </p>
+        </div>
+
+        <div class="card" id="contact">
+            <h2>Contact Us</h2>
+            <p>Email: info@abccollege.com</p>
+            <a href="mailto:info@abccollege.com">
+                Send Email
+            </a>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
