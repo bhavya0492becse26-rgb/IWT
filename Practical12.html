@@ -1,0 +1,33 @@
+Aim:
+To develop a website that demonstrates CSS transforms, transitions, and keyframe animations on images, buttons, and cards
+Program:
+<!DOCTYPE html> 
+<html lang="en"> 
+  <head>   
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+    <title>Document</title>  <style>   
+      body{             font-family: Arial, sans-serif;             text-align:center;             background:rosybrown;         }   
+      h1{             color:greenyellow;         }          
+      .card{             width:250px;             margin:20px auto;             padding:20px;             background:white;             border-radius:10px;             box-shadow:0 4px 8px powderblue;              transition: transform 0.5s;         }         
+      .card:hover{             transform: scale(1.1);         }                  
+      .btn{             padding:12px 25px;             background:royalblue;             color:palevioletred;             border:none;             border-radius:5px;             cursor:pointer;              transition: background-color 0.5s ease;         }         
+      .btn:hover{             background:palegreen;         }                  
+      
+      img{             width:250px;             border-radius:10px;              transition: transform 1s;         }         
+      img:hover{             transform: rotate(10deg);         }                  
+      .ball{             width:50px;             height:50px;             background:pink;             border-radius:50%;             position:relative;              animation: bounce 3s infinite;         }        
+      @keyframes bounce{             0%{left:0;}             50%{left:300px;}             100%{left:0;}         }    
+    </style> 
+  </head> 
+  <body>  
+    <h1>CSS Animation Demo</h1>  ]
+    <img src="https://encryptedtbn0.gstatic.com/images?q=tbn:ANd9GcQJncV8HdHZ7hg76mDP8FSjlaesR7ks3u0vo6fEsq3auw& s=10" alt="Image">  <br><br>  
+    <div class="card">     
+      <h2>Welcome</h2>    
+      <p>Hover over this card.</p>
+    </div> 
+    <button class="btn">Click Me</button>  <br><br> 
+    <div class="ball"></div> 
+  </body> 
+</html>  Output: 
