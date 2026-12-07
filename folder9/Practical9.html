@@ -1,0 +1,80 @@
+Aim
+To design and develop a responsive college/student portal webpage using HTML, external CSS, and JavaScript featuring a structured navigation menu, organized content sections, interactive buttons, validated forms, and clear user feedback messages based on fundamental UI/UX principles.
+
+Program:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Chitkara University Student Portal</h1>
+</header>
+
+<nav>
+    <a href="#home">Home</a> |
+    <a href="#profile">Profile</a> |
+    <a href="#courses">Courses</a> |
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<hr>
+
+<section id="home">
+    <h2>Welcome</h2>
+    <p>Welcome to the Chitkara University Student Portal.</p>
+</section>
+
+<section id="profile">
+    <h2>Student Profile</h2>
+    <p>Name: Bhavya</p>
+    <p>Roll No: 261099XXXX</p>
+    <button type="button">Edit Profile</button>
+</section>
+
+<section id="courses">
+    <h2>Registered Courses</h2>
+    <ul>
+        <li>Internet and Web Technologies</li>
+        <li>Data Structures</li>
+        <li>Database Management System</li>
+    </ul>
+</section>
+
+<section id="feedback">
+    <h2>Feedback Form</h2>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <br><br>
+
+        <label for="feedback">Feedback:</label>
+        <br>
+
+        <textarea id="feedback" name="feedback"
+                  rows="4" cols="40" required></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Submit Feedback">
+    </form>
+
+    <p><b>Message:</b> Thank you for your feedback!</p>
+</section>
+
+<hr>
+
+<footer>
+    <p>© 2026 Chitkara University</p>
+</footer>
+
+</body>
+</html>
